@@ -1,0 +1,219 @@
+{
+  "generatedAt": "2026-11-28T07:47:37.673Z",
+  "user": {
+    "name": "David Jeremic",
+    "login": "DakaGoa",
+    "url": "https://github.com/DakaGoa"
+  },
+  "tabs": [
+    {
+      "id": "plugins",
+      "label": "VST3 plugins"
+    },
+    {
+      "id": "apps",
+      "label": "Apps"
+    },
+    {
+      "id": "tools",
+      "label": "Windows tools"
+    },
+    {
+      "id": "web",
+      "label": "Web"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PsycheExplorer",
+      "tab": "apps",
+      "blurb": "Evidence-based AI research assistant for psychedelics, mental health and spirituality, with a 3D talking head made of molecules. Android, iOS and Windows.",
+      "url": "https://github.com/DakaGoa/PsycheExplorer",
+      "homepage": null,
+      "image": "https://raw.githubusercontent.com/DakaGoa/PsycheExplorer/HEAD/docs/head-thinking.png",
+      "stars": 0,
+      "pushedAt": "2026-11-28T07:30:18Z",
+      "archived": false,
+      "language": {
+        "name": "Dart",
+        "color": "#00B4AB"
+      },
+      "release": {
+        "tag": "v1.6.1",
+        "date": "2026-11-28T07:30:18Z",
+        "url": "https://github.com/DakaGoa/PsycheExplorer/releases/tag/v1.6.1",
+        "download": {
+          "name": "PsycheExplorer-1.6.1-Windows-Setup.exe",
+          "url": "https://github.com/DakaGoa/PsycheExplorer/releases/download/v1.6.1/PsycheExplorer-1.6.1-Windows-Setup.exe",
+          "size": 11784653
+        }
+      }
+    },
+    {
+      "name": "G-Master",
+      "tab": "plugins",
+      "blurb": "Goa trance mastering VST3 plugin: Auto Master, Kick/Bass clash check, 20 Goa presets, LUFS metering (JUCE)",
+      "url": "https://github.com/DakaGoa/G-Master",
+      "homepage": null,
+      "image": "https://raw.githubusercontent.com/DakaGoa/G-Master/HEAD/docs/screenshot.png",
+      "stars": 0,
+      "pushedAt": "2026-11-27T18:23:18Z",
+      "archived": false,
+      "language": {
+        "name": "C++",
+        "color": "#f34b7d"
+      },
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2026-11-27T18:19:04Z",
+        "url": "https://github.com/DakaGoa/G-Master/releases/tag/v1.0.0",
+        "download": {
+          "name": "G-Master-v1.0.0-win64.zip",
+          "url": "https://github.com/DakaGoa/G-Master/releases/download/v1.0.0/G-Master-v1.0.0-win64.zip",
+          "size": 3113404
+        }
+      }
+    },
+    {
+      "name": "G-Sidechain",
+      "tab": "plugins",
+      "blurb": "Auto-detecting kick/bass sidechain ducker VST3 plugin (JUCE)",
+      "url": "https://github.com/DakaGoa/G-Sidechain",
+      "homepage": null,
+      "image": "https://raw.githubusercontent.com/DakaGoa/G-Sidechain/HEAD/docs/screenshot.png",
+      "stars": 0,
+      "pushedAt": "2026-11-27T18:14:43Z",
+      "archived": false,
+      "language": {
+        "name": "C++",
+        "color": "#f34b7d"
+      },
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2026-11-27T18:05:14Z",
+        "url": "https://github.com/DakaGoa/G-Sidechain/releases/tag/v1.0.0",
+        "download": {
+          "name": "G-SideChain-v1.0.0-win64.zip",
+          "url": "https://github.com/DakaGoa/G-Sidechain/releases/download/v1.0.0/G-SideChain-v1.0.0-win64.zip",
+          "size": 6533808
+        }
+      }
+    },
+    {
+      "name": "G-OpenCleaner",
+      "tab": "tools",
+      "blurb": "Open-source PC cleaner and maintenance suite for Windows. A native Rust app with no activation, upsells or telemetry.",
+      "url": "https://github.com/DakaGoa/G-OpenCleaner",
+      "homepage": null,
+      "image": null,
+      "stars": 0,
+      "pushedAt": "2026-11-17T12:03:24Z",
+      "archived": false,
+      "language": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2026-11-17T11:43:34Z",
+        "url": "https://github.com/DakaGoa/G-OpenCleaner/releases/tag/v1.0.0",
+        "download": {
+          "name": "G-OpenCleanerSetup.exe",
+          "url": "https://github.com/DakaGoa/G-OpenCleaner/releases/download/v1.0.0/G-OpenCleanerSetup.exe",
+          "size": 9032192
+        }
+      }
+    },
+    {
+      "name": "G-SpaceAnalyzer",
+      "tab": "tools",
+      "blurb": "Fast disk space analyzer for Windows, written in Rust: space map, largest files, duplicates, old files and scan snapshots you can compare.",
+      "url": "https://github.com/DakaGoa/G-SpaceAnalyzer",
+      "homepage": null,
+      "image": "https://raw.githubusercontent.com/DakaGoa/G-SpaceAnalyzer/HEAD/assets/screenshot.png",
+      "stars": 0,
+      "pushedAt": "2026-11-16T02:37:10Z",
+      "archived": false,
+      "language": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "release": {
+        "tag": "v1.1.4",
+        "date": "2026-11-16T02:16:31Z",
+        "url": "https://github.com/DakaGoa/G-SpaceAnalyzer/releases/tag/v1.1.4",
+        "download": {
+          "name": "GSpaceAnalyzerSetup.exe",
+          "url": "https://github.com/DakaGoa/G-SpaceAnalyzer/releases/download/v1.1.4/GSpaceAnalyzerSetup.exe",
+          "size": 7281664
+        }
+      }
+    },
+    {
+      "name": "OLP",
+      "tab": "web",
+      "blurb": "Bilingual “What’s on” site for Old London Pub: live event calendar, push notifications and iCal export, shipped as a PWA and an Android app.",
+      "url": "https://github.com/DakaGoa/OLP",
+      "homepage": "https://dakagoa.github.io/OLP/",
+      "image": "https://raw.githubusercontent.com/DakaGoa/OLP/HEAD/tools/screens/desktop-cta.png",
+      "stars": 0,
+      "pushedAt": "2026-11-11T01:50:05Z",
+      "archived": false,
+      "language": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "release": null
+    },
+    {
+      "name": "GoaSynth",
+      "tab": "plugins",
+      "blurb": "Polyphonic virtual-analog synth for Goa trance: acid bass, supersaw leads, hoover stabs and PWM pads, with delay, chorus, phaser and reverb built in.",
+      "url": "https://github.com/DakaGoa/GoaSynth",
+      "homepage": null,
+      "image": "https://raw.githubusercontent.com/DakaGoa/GoaSynth/HEAD/docs/assets/ui-overview.png",
+      "stars": 0,
+      "pushedAt": "2026-10-06T20:16:28Z",
+      "archived": false,
+      "language": {
+        "name": "C++",
+        "color": "#f34b7d"
+      },
+      "release": {
+        "tag": "v1.6.0",
+        "date": "2026-10-04T01:28:18Z",
+        "url": "https://github.com/DakaGoa/GoaSynth/releases/tag/v1.6.0",
+        "download": {
+          "name": "GoaSynth-Setup-1.6.0.exe",
+          "url": "https://github.com/DakaGoa/GoaSynth/releases/download/v1.6.0/GoaSynth-Setup-1.6.0.exe",
+          "size": 22939648
+        }
+      }
+    },
+    {
+      "name": "G-AcidBase",
+      "tab": "plugins",
+      "blurb": "4× oversampled acid bass synth for Goa trance, with a 16-step sequencer and 50 presets. Original 303-inspired synthesis, as a VST3 and a standalone app.",
+      "url": "https://github.com/DakaGoa/G-AcidBase",
+      "homepage": "https://y4m4.github.io/GoaSynth/gacidbase/",
+      "image": "https://raw.githubusercontent.com/DakaGoa/GoaSynth/HEAD/docs/assets/gacidbase-ui.png",
+      "stars": 0,
+      "pushedAt": "2026-10-06T20:09:10Z",
+      "archived": false,
+      "language": {
+        "name": "C++",
+        "color": "#f34b7d"
+      },
+      "release": {
+        "tag": "v1.1.1",
+        "date": "2026-10-06T20:09:10Z",
+        "url": "https://github.com/DakaGoa/G-AcidBase/releases/tag/v1.1.1",
+        "download": {
+          "name": "G-AcidBase-Setup-1.1.1.exe",
+          "url": "https://github.com/DakaGoa/G-AcidBase/releases/download/v1.1.1/G-AcidBase-Setup-1.1.1.exe",
+          "size": 15421952
+        }
+      }
+    }
+  ]
+}

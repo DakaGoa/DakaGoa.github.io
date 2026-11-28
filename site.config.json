@@ -1,0 +1,45 @@
+{
+  "user": "DakaGoa",
+  "tabs": [
+    { "id": "plugins", "label": "VST3 plugins", "match": "vst3|audio-plugin" },
+    { "id": "apps", "label": "Apps" },
+    { "id": "tools", "label": "Windows tools" },
+    { "id": "web", "label": "Web" }
+  ],
+  "defaultTab": "apps",
+  "hide": ["DakaGoa", "DakaGoa.github.io", "Test", "Garvis"],
+  "repos": {
+    "G-Master": { "tab": "plugins", "image": "docs/screenshot.png" },
+    "G-Sidechain": { "tab": "plugins", "image": "docs/screenshot.png" },
+    "GoaSynth": {
+      "tab": "plugins",
+      "image": "docs/assets/ui-overview.png",
+      "blurb": "Polyphonic virtual-analog synth for Goa trance: acid bass, supersaw leads, hoover stabs and PWM pads, with delay, chorus, phaser and reverb built in."
+    },
+    "G-AcidBase": {
+      "tab": "plugins",
+      "image": "https://raw.githubusercontent.com/DakaGoa/GoaSynth/HEAD/docs/assets/gacidbase-ui.png",
+      "blurb": "4× oversampled acid bass synth for Goa trance, with a 16-step sequencer and 50 presets. Original 303-inspired synthesis, as a VST3 and a standalone app."
+    },
+    "PsycheExplorer": {
+      "tab": "apps",
+      "image": "docs/head-thinking.png",
+      "blurb": "Evidence-based AI research assistant for psychedelics, mental health and spirituality, with a 3D talking head made of molecules. Android, iOS and Windows."
+    },
+    "G-OpenCleaner": {
+      "tab": "tools",
+      "blurb": "Open-source PC cleaner and maintenance suite for Windows. A native Rust app with no activation, upsells or telemetry."
+    },
+    "G-SpaceAnalyzer": {
+      "tab": "tools",
+      "image": "assets/screenshot.png",
+      "blurb": "Fast disk space analyzer for Windows, written in Rust: space map, largest files, duplicates, old files and scan snapshots you can compare."
+    },
+    "OLP": {
+      "tab": "web",
+      "image": "tools/screens/desktop-cta.png",
+      "homepage": "https://dakagoa.github.io/OLP/",
+      "blurb": "Bilingual “What’s on” site for Old London Pub: live event calendar, push notifications and iCal export, shipped as a PWA and an Android app."
+    }
+  }
+}
