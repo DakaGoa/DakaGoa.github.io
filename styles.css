@@ -41,7 +41,6 @@ a { color: inherit; }
   isolation: isolate;
   background: radial-gradient(120% 80% at 50% 110%, #34188a 0%, var(--night) 60%);
 }
-.hero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
 .hero::after {
   content: ""; position: absolute; inset: auto 0 0; height: 30%; z-index: -1; pointer-events: none;
   background: linear-gradient(transparent, var(--night));
