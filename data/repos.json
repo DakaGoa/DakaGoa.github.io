@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:47:37.673Z",
+  "generatedAt": "2026-11-28T08:01:16.675Z",
   "user": {
     "name": "David Jeremic",
     "login": "DakaGoa",
@@ -31,13 +31,19 @@
       "url": "https://github.com/DakaGoa/PsycheExplorer",
       "homepage": null,
       "image": "https://raw.githubusercontent.com/DakaGoa/PsycheExplorer/HEAD/docs/head-thinking.png",
+      "facts": {
+        "Runs on": "Windows 10/11, Android 7+, iOS and iPadOS (built with Xcode)",
+        "Languages": "English, Serbian (Latin and Cyrillic)"
+      },
       "stars": 0,
       "pushedAt": "2026-11-28T07:30:18Z",
+      "createdAt": "2026-11-28T07:29:36Z",
       "archived": false,
       "language": {
         "name": "Dart",
         "color": "#00B4AB"
       },
+      "license": "MIT License",
       "release": {
         "tag": "v1.6.1",
         "date": "2026-11-28T07:30:18Z",
@@ -46,7 +52,33 @@
           "name": "PsycheExplorer-1.6.1-Windows-Setup.exe",
           "url": "https://github.com/DakaGoa/PsycheExplorer/releases/download/v1.6.1/PsycheExplorer-1.6.1-Windows-Setup.exe",
           "size": 11784653
-        }
+        },
+        "assets": [
+          {
+            "name": "PsycheExplorer-1.6.1-Windows-Setup.exe",
+            "url": "https://github.com/DakaGoa/PsycheExplorer/releases/download/v1.6.1/PsycheExplorer-1.6.1-Windows-Setup.exe",
+            "size": 11784653,
+            "downloads": 1
+          },
+          {
+            "name": "PsycheExplorer-1.6.1-Android.zip",
+            "url": "https://github.com/DakaGoa/PsycheExplorer/releases/download/v1.6.1/PsycheExplorer-1.6.1-Android.zip",
+            "size": 54926878,
+            "downloads": 1
+          },
+          {
+            "name": "PsycheExplorer-1.6.1-Windows-x64.zip",
+            "url": "https://github.com/DakaGoa/PsycheExplorer/releases/download/v1.6.1/PsycheExplorer-1.6.1-Windows-x64.zip",
+            "size": 13856689,
+            "downloads": 1
+          },
+          {
+            "name": "PsycheExplorer-1.6.1-iOS-Xcode-project.zip",
+            "url": "https://github.com/DakaGoa/PsycheExplorer/releases/download/v1.6.1/PsycheExplorer-1.6.1-iOS-Xcode-project.zip",
+            "size": 2987877,
+            "downloads": 1
+          }
+        ]
       }
     },
     {
@@ -56,13 +88,20 @@
       "url": "https://github.com/DakaGoa/G-Master",
       "homepage": null,
       "image": "https://raw.githubusercontent.com/DakaGoa/G-Master/HEAD/docs/screenshot.png",
+      "facts": {
+        "Runs on": "Windows, 64-bit",
+        "Format": "VST3 plugin",
+        "Presets": "20 Goa presets plus Init"
+      },
       "stars": 0,
       "pushedAt": "2026-11-27T18:23:18Z",
+      "createdAt": "2026-11-27T18:18:18Z",
       "archived": false,
       "language": {
         "name": "C++",
         "color": "#f34b7d"
       },
+      "license": "GNU Affero General Public License v3.0",
       "release": {
         "tag": "v1.0.0",
         "date": "2026-11-27T18:19:04Z",
@@ -71,7 +110,15 @@
           "name": "G-Master-v1.0.0-win64.zip",
           "url": "https://github.com/DakaGoa/G-Master/releases/download/v1.0.0/G-Master-v1.0.0-win64.zip",
           "size": 3113404
-        }
+        },
+        "assets": [
+          {
+            "name": "G-Master-v1.0.0-win64.zip",
+            "url": "https://github.com/DakaGoa/G-Master/releases/download/v1.0.0/G-Master-v1.0.0-win64.zip",
+            "size": 3113404,
+            "downloads": 1
+          }
+        ]
       }
     },
     {
@@ -81,13 +128,20 @@
       "url": "https://github.com/DakaGoa/G-Sidechain",
       "homepage": null,
       "image": "https://raw.githubusercontent.com/DakaGoa/G-Sidechain/HEAD/docs/screenshot.png",
+      "facts": {
+        "Runs on": "Windows, 64-bit",
+        "Format": "VST3 plugin and standalone app",
+        "Presets": "10 factory presets"
+      },
       "stars": 0,
       "pushedAt": "2026-11-27T18:14:43Z",
+      "createdAt": "2026-11-27T17:55:00Z",
       "archived": false,
       "language": {
         "name": "C++",
         "color": "#f34b7d"
       },
+      "license": "GNU Affero General Public License v3.0",
       "release": {
         "tag": "v1.0.0",
         "date": "2026-11-27T18:05:14Z",
@@ -96,7 +150,15 @@
           "name": "G-SideChain-v1.0.0-win64.zip",
           "url": "https://github.com/DakaGoa/G-Sidechain/releases/download/v1.0.0/G-SideChain-v1.0.0-win64.zip",
           "size": 6533808
-        }
+        },
+        "assets": [
+          {
+            "name": "G-SideChain-v1.0.0-win64.zip",
+            "url": "https://github.com/DakaGoa/G-Sidechain/releases/download/v1.0.0/G-SideChain-v1.0.0-win64.zip",
+            "size": 6533808,
+            "downloads": 2
+          }
+        ]
       }
     },
     {
@@ -106,13 +168,19 @@
       "url": "https://github.com/DakaGoa/G-OpenCleaner",
       "homepage": null,
       "image": null,
+      "facts": {
+        "Runs on": "Windows",
+        "Install": "Per-user installer or portable exe, no admin rights needed"
+      },
       "stars": 0,
       "pushedAt": "2026-11-17T12:03:24Z",
+      "createdAt": "2026-11-17T10:50:56Z",
       "archived": false,
       "language": {
         "name": "Rust",
         "color": "#dea584"
       },
+      "license": "The Unlicense",
       "release": {
         "tag": "v1.0.0",
         "date": "2026-11-17T11:43:34Z",
@@ -121,7 +189,21 @@
           "name": "G-OpenCleanerSetup.exe",
           "url": "https://github.com/DakaGoa/G-OpenCleaner/releases/download/v1.0.0/G-OpenCleanerSetup.exe",
           "size": 9032192
-        }
+        },
+        "assets": [
+          {
+            "name": "G-OpenCleanerSetup.exe",
+            "url": "https://github.com/DakaGoa/G-OpenCleaner/releases/download/v1.0.0/G-OpenCleanerSetup.exe",
+            "size": 9032192,
+            "downloads": 3
+          },
+          {
+            "name": "G-OpenCleaner-portable.zip",
+            "url": "https://github.com/DakaGoa/G-OpenCleaner/releases/download/v1.0.0/G-OpenCleaner-portable.zip",
+            "size": 2434456,
+            "downloads": 2
+          }
+        ]
       }
     },
     {
@@ -131,13 +213,19 @@
       "url": "https://github.com/DakaGoa/G-SpaceAnalyzer",
       "homepage": null,
       "image": "https://raw.githubusercontent.com/DakaGoa/G-SpaceAnalyzer/HEAD/assets/screenshot.png",
+      "facts": {
+        "Runs on": "Windows",
+        "Install": "Per-user installer, no admin rights needed"
+      },
       "stars": 0,
       "pushedAt": "2026-11-16T02:37:10Z",
+      "createdAt": "2026-11-16T00:53:41Z",
       "archived": false,
       "language": {
         "name": "Rust",
         "color": "#dea584"
       },
+      "license": "MIT License",
       "release": {
         "tag": "v1.1.4",
         "date": "2026-11-16T02:16:31Z",
@@ -146,7 +234,15 @@
           "name": "GSpaceAnalyzerSetup.exe",
           "url": "https://github.com/DakaGoa/G-SpaceAnalyzer/releases/download/v1.1.4/GSpaceAnalyzerSetup.exe",
           "size": 7281664
-        }
+        },
+        "assets": [
+          {
+            "name": "GSpaceAnalyzerSetup.exe",
+            "url": "https://github.com/DakaGoa/G-SpaceAnalyzer/releases/download/v1.1.4/GSpaceAnalyzerSetup.exe",
+            "size": 7281664,
+            "downloads": 2
+          }
+        ]
       }
     },
     {
@@ -156,13 +252,19 @@
       "url": "https://github.com/DakaGoa/OLP",
       "homepage": "https://dakagoa.github.io/OLP/",
       "image": "https://raw.githubusercontent.com/DakaGoa/OLP/HEAD/tools/screens/desktop-cta.png",
+      "facts": {
+        "Runs on": "Any browser (installable PWA) and Android",
+        "Languages": "English, Serbian"
+      },
       "stars": 0,
       "pushedAt": "2026-11-11T01:50:05Z",
+      "createdAt": "2026-11-10T04:39:29Z",
       "archived": false,
       "language": {
         "name": "JavaScript",
         "color": "#f1e05a"
       },
+      "license": null,
       "release": null
     },
     {
@@ -172,13 +274,20 @@
       "url": "https://github.com/DakaGoa/GoaSynth",
       "homepage": null,
       "image": "https://raw.githubusercontent.com/DakaGoa/GoaSynth/HEAD/docs/assets/ui-overview.png",
+      "facts": {
+        "Runs on": "Windows",
+        "Format": "VST3 instrument",
+        "Price": "€15 one-time, with a 24-hour full trial"
+      },
       "stars": 0,
       "pushedAt": "2026-10-06T20:16:28Z",
+      "createdAt": "2026-09-24T13:25:57Z",
       "archived": false,
       "language": {
         "name": "C++",
         "color": "#f34b7d"
       },
+      "license": null,
       "release": {
         "tag": "v1.6.0",
         "date": "2026-10-04T01:28:18Z",
@@ -187,7 +296,33 @@
           "name": "GoaSynth-Setup-1.6.0.exe",
           "url": "https://github.com/DakaGoa/GoaSynth/releases/download/v1.6.0/GoaSynth-Setup-1.6.0.exe",
           "size": 22939648
-        }
+        },
+        "assets": [
+          {
+            "name": "GoaSynth-1.6.0-win64.zip",
+            "url": "https://github.com/DakaGoa/GoaSynth/releases/download/v1.6.0/GoaSynth-1.6.0-win64.zip",
+            "size": 12163773,
+            "downloads": 51
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/DakaGoa/GoaSynth/releases/download/v1.6.0/SHA256SUMS.txt",
+            "size": 1341,
+            "downloads": 5
+          },
+          {
+            "name": "GoaSynth-Setup-1.6.0.exe",
+            "url": "https://github.com/DakaGoa/GoaSynth/releases/download/v1.6.0/GoaSynth-Setup-1.6.0.exe",
+            "size": 22939648,
+            "downloads": 50
+          },
+          {
+            "name": "GoaSynth-Setup-1.6.0.exe.sha256",
+            "url": "https://github.com/DakaGoa/GoaSynth/releases/download/v1.6.0/GoaSynth-Setup-1.6.0.exe.sha256",
+            "size": 91,
+            "downloads": 0
+          }
+        ]
       }
     },
     {
@@ -197,13 +332,20 @@
       "url": "https://github.com/DakaGoa/G-AcidBase",
       "homepage": "https://y4m4.github.io/GoaSynth/gacidbase/",
       "image": "https://raw.githubusercontent.com/DakaGoa/GoaSynth/HEAD/docs/assets/gacidbase-ui.png",
+      "facts": {
+        "Runs on": "Windows, 64-bit",
+        "Format": "VST3 instrument and standalone app",
+        "Presets": "50 factory presets"
+      },
       "stars": 0,
       "pushedAt": "2026-10-06T20:09:10Z",
+      "createdAt": "2026-10-05T03:26:46Z",
       "archived": false,
       "language": {
         "name": "C++",
         "color": "#f34b7d"
       },
+      "license": null,
       "release": {
         "tag": "v1.1.1",
         "date": "2026-10-06T20:09:10Z",
@@ -212,7 +354,33 @@
           "name": "G-AcidBase-Setup-1.1.1.exe",
           "url": "https://github.com/DakaGoa/G-AcidBase/releases/download/v1.1.1/G-AcidBase-Setup-1.1.1.exe",
           "size": 15421952
-        }
+        },
+        "assets": [
+          {
+            "name": "G-AcidBase-Windows-x64.zip",
+            "url": "https://github.com/DakaGoa/G-AcidBase/releases/download/v1.1.1/G-AcidBase-Windows-x64.zip",
+            "size": 12937167,
+            "downloads": 5
+          },
+          {
+            "name": "G-AcidBase-Setup-1.1.1.exe",
+            "url": "https://github.com/DakaGoa/G-AcidBase/releases/download/v1.1.1/G-AcidBase-Setup-1.1.1.exe",
+            "size": 15421952,
+            "downloads": 7
+          },
+          {
+            "name": "G-AcidBase-Setup-1.1.1.exe.sha256",
+            "url": "https://github.com/DakaGoa/G-AcidBase/releases/download/v1.1.1/G-AcidBase-Setup-1.1.1.exe.sha256",
+            "size": 93,
+            "downloads": 3
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/DakaGoa/G-AcidBase/releases/download/v1.1.1/SHA256SUMS.txt",
+            "size": 1073,
+            "downloads": 3
+          }
+        ]
       }
     }
   ]

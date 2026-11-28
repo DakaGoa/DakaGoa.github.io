@@ -1,6 +1,6 @@
 // Builds data/repos.json from public GitHub data plus site.config.json.
 // Local: GH_TOKEN=$(gh auth token) node scripts/fetch-repos.mjs   (CI passes the workflow token)
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 
 const cfg = JSON.parse(await readFile(new URL('../site.config.json', import.meta.url), 'utf8'));
@@ -37,18 +37,23 @@ const query = `query($login: String!) {
     repositories(first: 100, privacy: PUBLIC, ownerAffiliations: OWNER, isFork: false,
                  orderBy: { field: PUSHED_AT, direction: DESC }) {
       nodes {
-        name description url homepageUrl stargazerCount pushedAt isArchived
+        name description url homepageUrl stargazerCount pushedAt createdAt isArchived
         primaryLanguage { name color }
+        licenseInfo { name spdxId }
         repositoryTopics(first: 20) { nodes { topic { name } } }
-        latestRelease { tagName publishedAt url releaseAssets(first: 20) { nodes { name downloadUrl size } } }
+        latestRelease {
+          tagName publishedAt url descriptionHTML
+          releaseAssets(first: 50) { nodes { name downloadUrl size downloadCount } }
+        }
       }
     }
   }
 }`;
 
+const headers = { Authorization: `bearer ${token}`, 'User-Agent': 'portfolio-site-builder' };
 const res = await fetch('https://api.github.com/graphql', {
   method: 'POST',
-  headers: { Authorization: `bearer ${token}`, 'Content-Type': 'application/json', 'User-Agent': 'portfolio-site-builder' },
+  headers: { ...headers, 'Content-Type': 'application/json' },
   body: JSON.stringify({ query, variables: { login: cfg.user } }),
 });
 const json = await res.json();
@@ -57,34 +62,50 @@ const user = json.data.user;
 
 const raw = (repo, path) => (/^https?:/.test(path) ? path : `https://raw.githubusercontent.com/${cfg.user}/${repo}/HEAD/${path}`);
 
-const projects = user.repositories.nodes
-  .filter((r) => !cfg.hide.includes(r.name))
-  .map((r) => {
-    const extra = cfg.repos[r.name] || {};
-    const topics = r.repositoryTopics.nodes.map((n) => n.topic.name);
-    const rel = r.latestRelease;
-    const asset = rel && pickAsset(rel.releaseAssets.nodes);
-    return {
-      name: r.name,
-      tab: tabFor(r, topics),
-      blurb: extra.blurb || r.description || '',
-      url: r.url,
-      homepage: extra.homepage || r.homepageUrl || null,
-      image: extra.image ? raw(r.name, extra.image) : null,
-      stars: r.stargazerCount,
-      pushedAt: r.pushedAt,
-      archived: r.isArchived,
-      language: r.primaryLanguage,
-      release: rel && {
-        tag: rel.tagName,
-        date: rel.publishedAt,
-        url: rel.url,
-        download: asset && { name: asset.name, url: asset.downloadUrl, size: asset.size },
-      },
-    };
-  });
+const repos = user.repositories.nodes.filter((r) => !cfg.hide.includes(r.name));
 
-await mkdir(new URL('../data/', import.meta.url), { recursive: true });
+const projects = repos.map((r) => {
+  const extra = cfg.repos[r.name] || {};
+  const topics = r.repositoryTopics.nodes.map((n) => n.topic.name);
+  const rel = r.latestRelease;
+  const asset = rel && pickAsset(rel.releaseAssets.nodes);
+  return {
+    name: r.name,
+    tab: tabFor(r, topics),
+    blurb: extra.blurb || r.description || '',
+    url: r.url,
+    homepage: extra.homepage || r.homepageUrl || null,
+    image: extra.image ? raw(r.name, extra.image) : null,
+    facts: extra.facts || {},
+    stars: r.stargazerCount,
+    pushedAt: r.pushedAt,
+    createdAt: r.createdAt,
+    archived: r.isArchived,
+    language: r.primaryLanguage,
+    license: r.licenseInfo && (r.licenseInfo.spdxId === 'NOASSERTION' ? 'Custom license' : r.licenseInfo.name),
+    release: rel && {
+      tag: rel.tagName,
+      date: rel.publishedAt,
+      url: rel.url,
+      download: asset && { name: asset.name, url: asset.downloadUrl, size: asset.size },
+      assets: rel.releaseAssets.nodes.map((a) => ({ name: a.name, url: a.downloadUrl, size: a.size, downloads: a.downloadCount })),
+    },
+  };
+});
+
+// Heavy HTML (README rendered by GitHub, release notes) goes in one file per app, loaded when it is opened.
+const detailsDir = new URL('../data/details/', import.meta.url);
+await rm(detailsDir, { recursive: true, force: true });
+await mkdir(detailsDir, { recursive: true });
+await Promise.all(repos.map(async (r) => {
+  const res = await fetch(`https://api.github.com/repos/${cfg.user}/${r.name}/readme`, {
+    headers: { ...headers, Accept: 'application/vnd.github.html' },
+  });
+  if (!res.ok && res.status !== 404) throw new Error(`README of ${r.name}: HTTP ${res.status}`);
+  const details = { readme: res.ok ? await res.text() : null, releaseNotes: r.latestRelease?.descriptionHTML || null };
+  await writeFile(new URL(`${encodeURIComponent(r.name)}.json`, detailsDir), JSON.stringify(details) + '\n');
+}));
+
 const out = {
   generatedAt: new Date().toISOString(),
   user: { name: user.name, login: user.login, url: user.url },

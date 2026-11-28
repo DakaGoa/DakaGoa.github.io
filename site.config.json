@@ -1,45 +1,105 @@
 {
   "user": "DakaGoa",
   "tabs": [
-    { "id": "plugins", "label": "VST3 plugins", "match": "vst3|audio-plugin" },
-    { "id": "apps", "label": "Apps" },
-    { "id": "tools", "label": "Windows tools" },
-    { "id": "web", "label": "Web" }
+    {
+      "id": "plugins",
+      "label": "VST3 plugins",
+      "match": "vst3|audio-plugin"
+    },
+    {
+      "id": "apps",
+      "label": "Apps"
+    },
+    {
+      "id": "tools",
+      "label": "Windows tools"
+    },
+    {
+      "id": "web",
+      "label": "Web"
+    }
   ],
   "defaultTab": "apps",
-  "hide": ["DakaGoa", "DakaGoa.github.io", "Test", "Garvis"],
+  "hide": [
+    "DakaGoa",
+    "DakaGoa.github.io",
+    "Test",
+    "Garvis"
+  ],
   "repos": {
-    "G-Master": { "tab": "plugins", "image": "docs/screenshot.png" },
-    "G-Sidechain": { "tab": "plugins", "image": "docs/screenshot.png" },
+    "G-Master": {
+      "tab": "plugins",
+      "image": "docs/screenshot.png",
+      "facts": {
+        "Runs on": "Windows, 64-bit",
+        "Format": "VST3 plugin",
+        "Presets": "20 Goa presets plus Init"
+      }
+    },
+    "G-Sidechain": {
+      "tab": "plugins",
+      "image": "docs/screenshot.png",
+      "facts": {
+        "Runs on": "Windows, 64-bit",
+        "Format": "VST3 plugin and standalone app",
+        "Presets": "10 factory presets"
+      }
+    },
     "GoaSynth": {
       "tab": "plugins",
       "image": "docs/assets/ui-overview.png",
-      "blurb": "Polyphonic virtual-analog synth for Goa trance: acid bass, supersaw leads, hoover stabs and PWM pads, with delay, chorus, phaser and reverb built in."
+      "blurb": "Polyphonic virtual-analog synth for Goa trance: acid bass, supersaw leads, hoover stabs and PWM pads, with delay, chorus, phaser and reverb built in.",
+      "facts": {
+        "Runs on": "Windows",
+        "Format": "VST3 instrument",
+        "Price": "€15 one-time, with a 24-hour full trial"
+      }
     },
     "G-AcidBase": {
       "tab": "plugins",
       "image": "https://raw.githubusercontent.com/DakaGoa/GoaSynth/HEAD/docs/assets/gacidbase-ui.png",
-      "blurb": "4× oversampled acid bass synth for Goa trance, with a 16-step sequencer and 50 presets. Original 303-inspired synthesis, as a VST3 and a standalone app."
+      "blurb": "4× oversampled acid bass synth for Goa trance, with a 16-step sequencer and 50 presets. Original 303-inspired synthesis, as a VST3 and a standalone app.",
+      "facts": {
+        "Runs on": "Windows, 64-bit",
+        "Format": "VST3 instrument and standalone app",
+        "Presets": "50 factory presets"
+      }
     },
     "PsycheExplorer": {
       "tab": "apps",
       "image": "docs/head-thinking.png",
-      "blurb": "Evidence-based AI research assistant for psychedelics, mental health and spirituality, with a 3D talking head made of molecules. Android, iOS and Windows."
+      "blurb": "Evidence-based AI research assistant for psychedelics, mental health and spirituality, with a 3D talking head made of molecules. Android, iOS and Windows.",
+      "facts": {
+        "Runs on": "Windows 10/11, Android 7+, iOS and iPadOS (built with Xcode)",
+        "Languages": "English, Serbian (Latin and Cyrillic)"
+      }
     },
     "G-OpenCleaner": {
       "tab": "tools",
-      "blurb": "Open-source PC cleaner and maintenance suite for Windows. A native Rust app with no activation, upsells or telemetry."
+      "blurb": "Open-source PC cleaner and maintenance suite for Windows. A native Rust app with no activation, upsells or telemetry.",
+      "facts": {
+        "Runs on": "Windows",
+        "Install": "Per-user installer or portable exe, no admin rights needed"
+      }
     },
     "G-SpaceAnalyzer": {
       "tab": "tools",
       "image": "assets/screenshot.png",
-      "blurb": "Fast disk space analyzer for Windows, written in Rust: space map, largest files, duplicates, old files and scan snapshots you can compare."
+      "blurb": "Fast disk space analyzer for Windows, written in Rust: space map, largest files, duplicates, old files and scan snapshots you can compare.",
+      "facts": {
+        "Runs on": "Windows",
+        "Install": "Per-user installer, no admin rights needed"
+      }
     },
     "OLP": {
       "tab": "web",
       "image": "tools/screens/desktop-cta.png",
       "homepage": "https://dakagoa.github.io/OLP/",
-      "blurb": "Bilingual “What’s on” site for Old London Pub: live event calendar, push notifications and iCal export, shipped as a PWA and an Android app."
+      "blurb": "Bilingual “What’s on” site for Old London Pub: live event calendar, push notifications and iCal export, shipped as a PWA and an Android app.",
+      "facts": {
+        "Runs on": "Any browser (installable PWA) and Android",
+        "Languages": "English, Serbian"
+      }
     }
   }
 }
