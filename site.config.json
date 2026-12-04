@@ -76,6 +76,7 @@
     },
     "G-OpenCleaner": {
       "tab": "tools",
+      "image": "https://raw.githubusercontent.com/DakaGoa/DakaGoa.github.io/HEAD/img/G-OpenCleaner.png",
       "blurb": "Open-source PC cleaner and maintenance suite for Windows. A native Rust app with no activation, upsells or telemetry.",
       "facts": {
         "Runs on": "Windows",

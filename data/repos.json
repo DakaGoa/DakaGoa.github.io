@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:15:50.392Z",
+  "generatedAt": "2026-12-04T14:23:33.049Z",
   "user": {
     "name": "David Jeremic",
     "login": "DakaGoa",
@@ -59,7 +59,7 @@
             "name": "G-Aether-1.0.0-win64.zip",
             "url": "https://github.com/DakaGoa/G-Aether/releases/download/v1.0.0/G-Aether-1.0.0-win64.zip",
             "size": 6339444,
-            "downloads": 0
+            "downloads": 2
           }
         ]
       }
@@ -352,7 +352,7 @@
       "blurb": "Open-source PC cleaner and maintenance suite for Windows. A native Rust app with no activation, upsells or telemetry.",
       "url": "https://github.com/DakaGoa/G-OpenCleaner",
       "homepage": null,
-      "image": null,
+      "image": "https://raw.githubusercontent.com/DakaGoa/DakaGoa.github.io/HEAD/img/G-OpenCleaner.png",
       "facts": {
         "Runs on": "Windows",
         "Install": "Per-user installer or portable exe, no admin rights needed"
@@ -515,7 +515,7 @@
       "tab": "plugins",
       "blurb": "4× oversampled acid bass synth for Goa trance, with a 16-step sequencer and 50 presets. Original 303-inspired synthesis, as a VST3 and a standalone app.",
       "url": "https://github.com/DakaGoa/G-AcidBase",
-      "homepage": "https://y4m4.github.io/GoaSynth/gacidbase/",
+      "homepage": "https://dakagoa.github.io/GoaSynth/gacidbase/",
       "image": "https://raw.githubusercontent.com/DakaGoa/GoaSynth/HEAD/docs/assets/gacidbase-ui.png",
       "facts": {
         "Runs on": "Windows, 64-bit",
