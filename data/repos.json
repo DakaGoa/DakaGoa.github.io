@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:01:16.675Z",
+  "generatedAt": "2026-12-04T14:15:50.392Z",
   "user": {
     "name": "David Jeremic",
     "login": "DakaGoa",
@@ -24,6 +24,191 @@
     }
   ],
   "projects": [
+    {
+      "name": "G-Aether",
+      "tab": "plugins",
+      "blurb": "Free, open-source VST3 that retunes any audio to sacred frequencies (432, 528 Hz and more), with live mode, tuning detection and a binaural drone. JUCE, AGPLv3.",
+      "url": "https://github.com/DakaGoa/G-Aether",
+      "homepage": null,
+      "image": "https://raw.githubusercontent.com/DakaGoa/G-Aether/HEAD/docs/ui-432.png",
+      "facts": {
+        "Runs on": "Windows, 64-bit (macOS and Linux from source)",
+        "Format": "VST3 effect and standalone app",
+        "Tunings": "10 sacred frequencies, or any A4 from 400 to 480 Hz"
+      },
+      "stars": 0,
+      "pushedAt": "2026-12-04T14:02:49Z",
+      "createdAt": "2026-12-04T14:01:16Z",
+      "archived": false,
+      "language": {
+        "name": "C++",
+        "color": "#f34b7d"
+      },
+      "license": "GNU Affero General Public License v3.0",
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2026-12-04T14:02:50Z",
+        "url": "https://github.com/DakaGoa/G-Aether/releases/tag/v1.0.0",
+        "download": {
+          "name": "G-Aether-1.0.0-win64.zip",
+          "url": "https://github.com/DakaGoa/G-Aether/releases/download/v1.0.0/G-Aether-1.0.0-win64.zip",
+          "size": 6339444
+        },
+        "assets": [
+          {
+            "name": "G-Aether-1.0.0-win64.zip",
+            "url": "https://github.com/DakaGoa/G-Aether/releases/download/v1.0.0/G-Aether-1.0.0-win64.zip",
+            "size": 6339444,
+            "downloads": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "G-RaveON",
+      "tab": "apps",
+      "blurb": "Find techno, house, trance and psytrance parties and festivals worldwide: filter by date, genre and country, browse on a map, save nights to your calendar with reminders and follow artists. Windows, Android and web.",
+      "url": "https://github.com/DakaGoa/G-RaveON",
+      "homepage": "https://dakagoa.github.io/G-RaveON/",
+      "image": "https://raw.githubusercontent.com/DakaGoa/G-RaveON/HEAD/ui/public/pwa/og-image.jpg",
+      "facts": {
+        "Runs on": "Windows, Android (arm64) and any browser (installable PWA)"
+      },
+      "stars": 0,
+      "pushedAt": "2026-12-04T09:09:00Z",
+      "createdAt": "2026-12-01T11:45:33Z",
+      "archived": false,
+      "language": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "license": null,
+      "release": {
+        "tag": "v0.7.1",
+        "date": "2026-12-04T01:38:40Z",
+        "url": "https://github.com/DakaGoa/G-RaveON/releases/tag/v0.7.1",
+        "download": {
+          "name": "G-RaveON_0.7.1_arm64.apk",
+          "url": "https://github.com/DakaGoa/G-RaveON/releases/download/v0.7.1/G-RaveON_0.7.1_arm64.apk",
+          "size": 17119970
+        },
+        "assets": [
+          {
+            "name": "G-RaveON_0.7.1_arm64.apk",
+            "url": "https://github.com/DakaGoa/G-RaveON/releases/download/v0.7.1/G-RaveON_0.7.1_arm64.apk",
+            "size": 17119970,
+            "downloads": 1
+          },
+          {
+            "name": "G-RaveON-android-arm64.apk",
+            "url": "https://github.com/DakaGoa/G-RaveON/releases/download/v0.7.1/G-RaveON-android-arm64.apk",
+            "size": 17124066,
+            "downloads": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "G-KickHealer",
+      "tab": "plugins",
+      "blurb": "VST3 that finds where kick and bass fight and keeps fixing the sidechain duck until the kick wins",
+      "url": "https://github.com/DakaGoa/G-KickHealer",
+      "homepage": null,
+      "image": "https://raw.githubusercontent.com/DakaGoa/G-KickHealer/HEAD/docs/screenshot.png",
+      "facts": {
+        "Runs on": "Windows, 64-bit",
+        "Format": "VST3 effect",
+        "Styles": "General, Goa / Psytrance, Techno, House, Drum & Bass"
+      },
+      "stars": 0,
+      "pushedAt": "2026-12-04T07:38:24Z",
+      "createdAt": "2026-12-04T07:24:08Z",
+      "archived": false,
+      "language": {
+        "name": "C++",
+        "color": "#f34b7d"
+      },
+      "license": "GNU Affero General Public License v3.0",
+      "release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-04T07:38:24Z",
+        "url": "https://github.com/DakaGoa/G-KickHealer/releases/tag/v1.1.0",
+        "download": {
+          "name": "G-KickHealer-v1.1.0-win64.zip",
+          "url": "https://github.com/DakaGoa/G-KickHealer/releases/download/v1.1.0/G-KickHealer-v1.1.0-win64.zip",
+          "size": 6303947
+        },
+        "assets": [
+          {
+            "name": "G-KickHealer-v1.1.0-win64.zip",
+            "url": "https://github.com/DakaGoa/G-KickHealer/releases/download/v1.1.0/G-KickHealer-v1.1.0-win64.zip",
+            "size": 6303947,
+            "downloads": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "G-Uninstaller",
+      "tab": "tools",
+      "blurb": "Uninstall Windows apps completely: records every installation and removes every file, registry key and service it left. Rust, free and open source.",
+      "url": "https://github.com/DakaGoa/G-Uninstaller",
+      "homepage": null,
+      "image": "https://raw.githubusercontent.com/DakaGoa/G-Uninstaller/HEAD/screenshot-dark-uhd.png",
+      "facts": {
+        "Runs on": "Windows 11, 64-bit (Windows 10 untested)",
+        "Install": "Per-user installer, no admin rights needed"
+      },
+      "stars": 0,
+      "pushedAt": "2026-12-04T00:13:06Z",
+      "createdAt": "2026-12-04T00:12:54Z",
+      "archived": false,
+      "language": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "license": "MIT License",
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2026-12-04T00:13:06Z",
+        "url": "https://github.com/DakaGoa/G-Uninstaller/releases/tag/v1.0.0",
+        "download": {
+          "name": "G-Uninstaller-Setup-1.0.0.exe",
+          "url": "https://github.com/DakaGoa/G-Uninstaller/releases/download/v1.0.0/G-Uninstaller-Setup-1.0.0.exe",
+          "size": 5084339
+        },
+        "assets": [
+          {
+            "name": "G-Uninstaller-Setup-1.0.0.exe",
+            "url": "https://github.com/DakaGoa/G-Uninstaller/releases/download/v1.0.0/G-Uninstaller-Setup-1.0.0.exe",
+            "size": 5084339,
+            "downloads": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "G-Adventures",
+      "tab": "apps",
+      "blurb": "Upcoming hikes and outdoor events from Serbian mountaineering clubs, in one app for Windows and Android. Rust + Tauri 2. Free and open source (MIT).",
+      "url": "https://github.com/DakaGoa/G-Adventures",
+      "homepage": "https://dakagoa.github.io/G-Adventures/",
+      "image": "https://raw.githubusercontent.com/DakaGoa/G-Adventures/HEAD/web/img/desk-dark-en.webp",
+      "facts": {
+        "Runs on": "Windows, Android and any browser",
+        "Languages": "English, Serbian"
+      },
+      "stars": 0,
+      "pushedAt": "2026-11-30T17:32:43Z",
+      "createdAt": "2026-11-30T14:10:18Z",
+      "archived": false,
+      "language": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "license": "MIT License",
+      "release": null
+    },
     {
       "name": "PsycheExplorer",
       "tab": "apps",
@@ -116,7 +301,7 @@
             "name": "G-Master-v1.0.0-win64.zip",
             "url": "https://github.com/DakaGoa/G-Master/releases/download/v1.0.0/G-Master-v1.0.0-win64.zip",
             "size": 3113404,
-            "downloads": 1
+            "downloads": 2
           }
         ]
       }
@@ -156,7 +341,7 @@
             "name": "G-SideChain-v1.0.0-win64.zip",
             "url": "https://github.com/DakaGoa/G-Sidechain/releases/download/v1.0.0/G-SideChain-v1.0.0-win64.zip",
             "size": 6533808,
-            "downloads": 2
+            "downloads": 4
           }
         ]
       }
@@ -302,7 +487,7 @@
             "name": "GoaSynth-1.6.0-win64.zip",
             "url": "https://github.com/DakaGoa/GoaSynth/releases/download/v1.6.0/GoaSynth-1.6.0-win64.zip",
             "size": 12163773,
-            "downloads": 51
+            "downloads": 52
           },
           {
             "name": "SHA256SUMS.txt",
@@ -314,13 +499,13 @@
             "name": "GoaSynth-Setup-1.6.0.exe",
             "url": "https://github.com/DakaGoa/GoaSynth/releases/download/v1.6.0/GoaSynth-Setup-1.6.0.exe",
             "size": 22939648,
-            "downloads": 50
+            "downloads": 51
           },
           {
             "name": "GoaSynth-Setup-1.6.0.exe.sha256",
             "url": "https://github.com/DakaGoa/GoaSynth/releases/download/v1.6.0/GoaSynth-Setup-1.6.0.exe.sha256",
             "size": 91,
-            "downloads": 0
+            "downloads": 1
           }
         ]
       }
@@ -360,19 +545,19 @@
             "name": "G-AcidBase-Windows-x64.zip",
             "url": "https://github.com/DakaGoa/G-AcidBase/releases/download/v1.1.1/G-AcidBase-Windows-x64.zip",
             "size": 12937167,
-            "downloads": 5
+            "downloads": 6
           },
           {
             "name": "G-AcidBase-Setup-1.1.1.exe",
             "url": "https://github.com/DakaGoa/G-AcidBase/releases/download/v1.1.1/G-AcidBase-Setup-1.1.1.exe",
             "size": 15421952,
-            "downloads": 7
+            "downloads": 8
           },
           {
             "name": "G-AcidBase-Setup-1.1.1.exe.sha256",
             "url": "https://github.com/DakaGoa/G-AcidBase/releases/download/v1.1.1/G-AcidBase-Setup-1.1.1.exe.sha256",
             "size": 93,
-            "downloads": 3
+            "downloads": 4
           },
           {
             "name": "SHA256SUMS.txt",

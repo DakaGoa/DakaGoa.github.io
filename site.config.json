@@ -100,6 +100,50 @@
         "Runs on": "Any browser (installable PWA) and Android",
         "Languages": "English, Serbian"
       }
+    },
+    "G-Aether": {
+      "tab": "plugins",
+      "image": "docs/ui-432.png",
+      "facts": {
+        "Runs on": "Windows, 64-bit (macOS and Linux from source)",
+        "Format": "VST3 effect and standalone app",
+        "Tunings": "10 sacred frequencies, or any A4 from 400 to 480 Hz"
+      }
+    },
+    "G-KickHealer": {
+      "tab": "plugins",
+      "image": "docs/screenshot.png",
+      "facts": {
+        "Runs on": "Windows, 64-bit",
+        "Format": "VST3 effect",
+        "Styles": "General, Goa / Psytrance, Techno, House, Drum & Bass"
+      }
+    },
+    "G-RaveON": {
+      "tab": "apps",
+      "image": "ui/public/pwa/og-image.jpg",
+      "homepage": "https://dakagoa.github.io/G-RaveON/",
+      "blurb": "Find techno, house, trance and psytrance parties and festivals worldwide: filter by date, genre and country, browse on a map, save nights to your calendar with reminders and follow artists. Windows, Android and web.",
+      "facts": {
+        "Runs on": "Windows, Android (arm64) and any browser (installable PWA)"
+      }
+    },
+    "G-Adventures": {
+      "tab": "apps",
+      "image": "web/img/desk-dark-en.webp",
+      "homepage": "https://dakagoa.github.io/G-Adventures/",
+      "facts": {
+        "Runs on": "Windows, Android and any browser",
+        "Languages": "English, Serbian"
+      }
+    },
+    "G-Uninstaller": {
+      "tab": "tools",
+      "image": "screenshot-dark-uhd.png",
+      "facts": {
+        "Runs on": "Windows 11, 64-bit (Windows 10 untested)",
+        "Install": "Per-user installer, no admin rights needed"
+      }
     }
   }
 }
